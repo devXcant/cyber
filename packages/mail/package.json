@@ -1,0 +1,13 @@
+{
+  "name": "@cinder/mail",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@cinder/config": "0.1.0",
+    "@cinder/db": "0.1.0",
+    "resend": "^6.1.2"
+  }
+}

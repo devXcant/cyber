@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #000000;
+  --color-carbon: #0a0a0a;
+  --color-graphite: #121212;
+  --color-line: #2c2c2c;
+  --color-hair: #3a3a3a;
+  --color-frost: #ffffff;
+  --color-ash: #b8b8b8;
+  --color-smoke: #8a8a8a;
+  --color-slate: #5c5c5c;
+  --color-volcanic: #e2301c;
+  --color-volcanic-dim: #8a1c12;
+  --color-status-active: #3ddc97;
+  --color-status-running: #4c8dff;
+  --color-status-compiling: #e8a317;
+  --color-status-scanning: #2ec4d6;
+  --font-sans: var(--font-ibm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background: #000;
+  color: #fff;
+  min-height: 100%;
+}
+
+body {
+  font-feature-settings: "tnum" on;
+}
+
+::selection {
+  background: #e2301c;
+  color: #fff;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2c2c2c #000;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+select option {
+  background: #000;
+  color: #fff;
+}
+
+.react-flow {
+  background: #000;
+}
+
+.react-flow__controls {
+  box-shadow: none;
+  border: 1px solid #2c2c2c;
+}
+
+.react-flow__controls-button {
+  background: #0a0a0a;
+  border-bottom: 1px solid #2c2c2c;
+  fill: #fff;
+}
+
+.react-flow__minimap {
+  border: 1px solid #2c2c2c;
+}

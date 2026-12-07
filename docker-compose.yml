@@ -1,0 +1,42 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cinder
+      POSTGRES_PASSWORD: cinder
+      POSTGRES_DB: cinder
+    ports:
+      - "5433:5432"
+    volumes:
+      - cinder_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cinder -d cinder"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: cinder
+      MINIO_ROOT_PASSWORD: cinder-minio
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - cinder_minio:/data
+
+volumes:
+  cinder_pg:
+  cinder_minio:

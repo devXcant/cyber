@@ -1,0 +1,9 @@
+node_modules
+.next
+data/**
+!data/.gitkeep
+.env
+apps/agent-rs/target
+.DS_Store
+*.log
+*.tsbuildinfo

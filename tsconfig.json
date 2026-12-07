@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@cinder/ai": ["./packages/ai/src/index.ts"],
+      "@cinder/types": ["./packages/types/src/index.ts"],
+      "@cinder/config": ["./packages/config/src/index.ts"],
+      "@cinder/db": ["./packages/db/src/index.ts"],
+      "@cinder/auth": ["./packages/auth/src/index.ts"],
+      "@cinder/security": ["./packages/security/src/index.ts"],
+      "@cinder/policy": ["./packages/policy/src/index.ts"],
+      "@cinder/protocol": ["./packages/protocol/src/index.ts"],
+      "@cinder/mail": ["./packages/mail/src/index.ts"],
+      "@cinder/queue": ["./packages/queue/src/index.ts"],
+      "@cinder/objects": ["./packages/objects/src/index.ts"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "next-env.d.ts",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
